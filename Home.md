@@ -1,21 +1,21 @@
 Welcome to the wiki for chips_avr_examples with AVR assembly code example projects.  
 
-[I2C_Master_Code_Dev ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Master_Code_Dev/I2C_DemoBoard)
+[I2C_Master_Code_Dev ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Master_Code_Dev/I2C_DemoBoard)  
 Demo board code used to develop I2C Master and Slave code.  
 There are also drivers for a dual 7-segment LED display and 4x4 hex keypad.  
 
-[R2_Comm_Link](https://github.com/CmdrZin/chips_avr_examples/tree/master/R2_Comm_Link)
+[R2_Comm_Link](https://github.com/CmdrZin/chips_avr_examples/tree/master/R2_Comm_Link)  
 Designed to provide audio communications using Dual Tones and Goertiz tone detection.  
 The project also contains a differential LED display driver and I2C interface.  
 
-[SumoBot_Code_Dev](https://github.com/CmdrZin/chips_avr_examples/tree/master/SumoBot_Code_Dev/SumoRing)
+[SumoBot_Code_Dev](https://github.com/CmdrZin/chips_avr_examples/tree/master/SumoBot_Code_Dev/SumoRing)  
 Control code for a Sumo Bot using my LCD_CDM-16100 Demo board.  
 The control code has two modes: Drive in a square and Avoid dark lines.
 It would be fairly simple to add a Line follower mode.
 The motors are continuous servos, so there is a Servo control module.  
 There is also an ADC data module for the line sensors.  
 
-[TankBot_Code_Dev](https://github.com/CmdrZin/chips_avr_examples/tree/master/TankBot_Code_Dev/TankBotTest)
+[TankBot_Code_Dev](https://github.com/CmdrZin/chips_avr_examples/tree/master/TankBot_Code_Dev/TankBotTest)  
 This is a primary project to build a roving bot.  
 It has several modules to provide DC PWM motor control, Sonar range, and IR range sensors.  
 The control logic follows the same mode based state machine as the SumoBot.  
