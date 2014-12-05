@@ -20,8 +20,9 @@ The motors are continuous servos, so there is a Servo control module.
 There is also an ADC data module for the line sensors.  
 
 [TankBot_Code_Dev](https://github.com/CmdrZin/chips_avr_examples/tree/master/TankBot_Code_Dev/TankBotTest)  
-This is a primary project to build a roving bot.  
-It has several modules to provide DC PWM motor control, Sonar range, and IR range sensors.  
+This is a primary project to build a roving bot. All module have been tested: PWM, IR, Sonar, Demo control.  
+It has modules that provide DC PWM motor control, Sonar range, and IR range sensors, and a Demo state machine 
+to show simple operations.  
 The control logic follows the same mode based state machine as the SumoBot.  
 Now uses the I2C Master Lib and a Text formatting module to send out sensor data for display.  
 There will also be I2C Slave, a RS-232 module, and a SPI interface for WiFi.  
