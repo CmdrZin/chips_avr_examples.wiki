@@ -4,9 +4,13 @@ Welcome to the wiki for chips_avr_examples with AVR assembly code example projec
 Demo board code used to develop I2C Master and Slave code.  
 There are also drivers for a dual 7-segment LED display and 4x4 hex keypad.  
 
-[I2C_Slave_Code_Dev ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Slave_Code_Dev/I2C_Logger)  
+[I2C_Slave_Code_Dev/I2C_Logger ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Slave_Code_Dev/I2C_Logger)  
 Uses the LCD_CDM-16100 Demo board as a Logger display based on I2C Slave code.  
 I2C Master code and Text formatting has been added to the TankBot code to send sensor data for display.  
+
+[I2C_Slave_Code_Dev/I2C_SlaveCore ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Slave_Code_Dev/I2C_SlaveCore)  
+Uses the LCD_CDM-16100 Demo board to demo an I2C Slave control API project.  
+The i2c_ArduinoWriteRead.zip is a sketch using a MEGA 2650 board to control I2C demo board.  
 
 [R2_Comm_Link](https://github.com/CmdrZin/chips_avr_examples/tree/master/R2_Comm_Link)  
 Designed to provide audio communications using Dual Tones and Goertiz tone detection.  
