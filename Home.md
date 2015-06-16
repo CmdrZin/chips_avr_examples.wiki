@@ -31,4 +31,7 @@ The control logic follows the same mode based state machine as the SumoBot.
 Now uses the I2C Master Lib and a Text formatting module to send out sensor data for display.  
 There will also be I2C Slave, a RS-232 module, and a SPI interface for WiFi.  
 
+[Example AVR C Code] (https://github.com/CmdrZin/chips_avr_examples/tree/master/Example AVR C Code)  
+Several AVR C code hardware drivers and interface examples.  
+
 More to come.
