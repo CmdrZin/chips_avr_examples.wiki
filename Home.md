@@ -1,4 +1,4 @@
-Welcome to the wiki for chips_avr_examples with AVR assembly code example projects.  
+Welcome to the wiki for chips_avr_examples with AVR Assembly and C code example projects.  
 
 [I2C_Master_Code_Dev ](https://github.com/CmdrZin/chips_avr_examples/tree/master/I2C_Master_Code_Dev/I2C_DemoBoard)  
 Demo board code used to develop I2C Master and Slave code.  
@@ -33,5 +33,8 @@ There will also be I2C Slave, a RS-232 module, and a SPI interface for WiFi.
 
 [Example AVR C Code] (https://github.com/CmdrZin/chips_avr_examples/tree/master/Example AVR C Code)  
 Several AVR C code hardware drivers and interface examples.  
+
+[I2C Slave Tutorial] (https://github.com/CmdrZin/chips_I2C_Slave_tutorial)  
+Source code for the I2C Slave examples described in the tutorial.  
 
 More to come.
