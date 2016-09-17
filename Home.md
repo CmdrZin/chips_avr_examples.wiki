@@ -37,4 +37,8 @@ Several AVR C code hardware drivers and interface examples.
 [I2C Slave Tutorial] (https://github.com/CmdrZin/chips_I2C_Slave_tutorial)  
 Source code for the I2C Slave examples described in the tutorial.  
 
+[AnimatronicFaceBoard] (https://github.com/CmdrZin/chips_avr_examples/tree/master/AnimatronicFaceBoard)  
+Source code for the Face Animatronic development board. This includes the I2C Master which serial 
+and the I2C Slave board. Both boards support 8 ADC data collection for reading resistor pots.  
+
 More to come.
